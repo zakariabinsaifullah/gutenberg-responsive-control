@@ -1,0 +1,32 @@
+{
+    "name": "gutenberg-responsive-control",
+    "version": "1.0.0",
+    "description": "A responsive device control component for WordPress Gutenberg blocks",
+    "main": "build/index.js",
+    "style": "build/style-index.css",
+    "files": [
+        "build",
+        "src"
+    ],
+    "scripts": {
+        "build": "wp-scripts build",
+        "start": "wp-scripts start",
+        "lint:js": "wp-scripts lint-js",
+        "prepublishOnly": "npm run build"
+    },
+    "peerDependencies": {
+        "@wordpress/data": ">=9.0.0",
+        "@wordpress/element": ">=5.0.0"
+    },
+    "devDependencies": {
+        "@wordpress/scripts": "^30.0.0"
+    },
+    "keywords": [
+        "wordpress",
+        "gutenberg",
+        "block",
+        "responsive",
+        "control"
+    ],
+    "license": "GPL-2.0-or-later"
+}
